@@ -1,0 +1,2 @@
+Welcome to the AWSclass wiki!
+https://docs.aws.amazon.com/pdfs/whitepapers/latest/aws-overview/aws-overview.pdf
